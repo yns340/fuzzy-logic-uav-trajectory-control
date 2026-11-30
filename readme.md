@@ -111,4 +111,4 @@ Across 659 simulation steps, the controller generated the following command dist
 ## License & Data Attribution
 
 - **Source Code:** The Python implementation, fuzzy inference engine, and visualization scripts in this repository are licensed under the **MIT License**.
-- **Dataset:** The flight telemetry dataset (`fin.csv`) is sourced from Kaggle ([Drone Flight Video with Telemetry (GPS & ESC)]([https://www.kaggle.com/datasets/kunalkarnik95/drone-flight-video-with-telemetry-gps-esc](https://www.kaggle.com/datasets/kunalkarnik95/drone-flight-video-with-telemetry-gps-esc/code))), where its license is listed as _Unknown_. It is referenced and utilized in this project strictly for non-commercial, academic, and educational purposes.
+- **Dataset:** The flight telemetry dataset (`fin.csv`) is sourced from Kaggle ([Drone Flight Video with Telemetry (GPS & ESC)](https://www.kaggle.com/datasets/kunalkarnik95/drone-flight-video-with-telemetry-gps-esc/code)), where its license is listed as _Unknown_. It is referenced and utilized in this project strictly for non-commercial, academic, and educational purposes.
