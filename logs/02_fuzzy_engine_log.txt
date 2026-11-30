@@ -1,0 +1,85 @@
+==========================================================
+ADIM 2: 3 GİRDİLİ BULANIK KARAR MOTORU VE SİMÜLASYON RAPORU
+Tarih/Saat: 2026-11-30 13:06:16
+==========================================================
+
+[1] GİRDİ VERİSİ YÜKLENDİ (db/processed_flight.csv)
+- İşlenecek Zaman Adımı Sayısı: 659
+
+[2] BULANIK MİMARİ VE KURAL TABANI
+- Çıkarım Metodu: Mamdani Fuzzy Inference System
+- Durulaştırma (Defuzzification): Centroid (Ağırlık Merkezi)
+- Aktif Girdiler: xte [-4.5, 4.5], heading_error [-60.0, 60.0], hiz [0.0, 3.2]
+- Toplam Aktif Kural Sayısı: 17
+
+[3] TANIMLANAN BULANIK KURALLAR
+  Kural 01: IF xte[sol_yuksek] AND (heading_error[burun_sol] OR heading_error[burun_hizali]) THEN komut[sert_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 02: IF (xte[sol_yuksek] AND heading_error[burun_sag]) AND hiz[yavas] THEN komut[yumusak_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 03: IF (xte[sol_yuksek] AND heading_error[burun_sag]) AND (hiz[normal] OR hiz[hizli]) THEN komut[sert_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 04: IF xte[sol_dusuk] AND heading_error[burun_sol] THEN komut[sert_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 05: IF (xte[sol_dusuk] AND heading_error[burun_hizali]) AND hiz[hizli] THEN komut[sert_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 06: IF (xte[sol_dusuk] AND heading_error[burun_hizali]) AND (hiz[yavas] OR hiz[normal]) THEN komut[yumusak_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 07: IF xte[sol_dusuk] AND heading_error[burun_sag] THEN komut[duz_git]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 08: IF xte[rotada] AND heading_error[burun_hizali] THEN komut[duz_git]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 09: IF xte[rotada] AND heading_error[burun_sag] THEN komut[yumusak_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 10: IF xte[rotada] AND heading_error[burun_sol] THEN komut[yumusak_sag]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 11: IF xte[sag_dusuk] AND heading_error[burun_sag] THEN komut[sert_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 12: IF (xte[sag_dusuk] AND heading_error[burun_hizali]) AND hiz[hizli] THEN komut[sert_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 13: IF (xte[sag_dusuk] AND heading_error[burun_hizali]) AND (hiz[yavas] OR hiz[normal]) THEN komut[yumusak_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 14: IF xte[sag_dusuk] AND heading_error[burun_sol] THEN komut[duz_git]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 15: IF xte[sag_yuksek] AND (heading_error[burun_sag] OR heading_error[burun_hizali]) THEN komut[sert_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 16: IF (xte[sag_yuksek] AND heading_error[burun_sol]) AND hiz[yavas] THEN komut[yumusak_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+  Kural 17: IF (xte[sag_yuksek] AND heading_error[burun_sol]) AND (hiz[normal] OR hiz[hizli]) THEN komut[sert_sol]
+	AND aggregation function : fmin
+	OR aggregation function  : fmax
+
+[4] SİMÜLASYON ÇIKTI ÖZETİ (db/fuzzy_results.csv)
+count    659.000000
+mean     -36.092791
+std       32.761212
+min      -79.062500
+25%      -75.176590
+50%      -31.764670
+75%      -26.154614
+max       78.274818
+
+[5] OTONOM KARAR DAĞILIMI (TOPLAM 659 ADIM)
+- Yumusak Sol       : 364 adım (%55.2)
+- Sert Sol          : 180 adım (%27.3)
+- Duz Git (Rotada)  :  76 adım (%11.5)
+- Yumusak Sag       :  23 adım (%3.5)
+- Sert Sag          :  16 adım (%2.4)
+
+==========================================================

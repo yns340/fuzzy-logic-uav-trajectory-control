@@ -1,0 +1,38 @@
+==========================================================
+ADIM 1: VERİ SETİ ANALİZİ VE ÖN İŞLEME RAPORU
+Tarih/Saat: 2026-11-30 12:25:01
+==========================================================
+
+[1] HAM VERİ SETİ ÖZETİ (db/fin.csv)
+- Toplam Satır Sayısı: 983
+- Toplam Sütun Sayısı: 43
+- Mevcut Sütunlar: ['Id', 'Time(seconds)', 'Time(text)', 'Latitude', 'Longitude', 'FlightMode', 'Altitude(feet)', 'Altitude(meters)', 'VpsAltitude(feet)', 'VpsAltitude(meters)', 'HSpeed(mph)', 'HSpeed(m/s)', 'GpsSpeed(mph)', 'GpsSpeed(m/s)', 'HomeDistance(feet)', 'HomeDistance(meters)', 'HomeLatitude', 'HomeLongitude', 'GpsCount', 'GpsLevel', 'BatteryPower(%)', 'BatteryVoltage', 'BatteryVoltageDeviation', 'BatteryCell1Voltage', 'BatteryCell2Voltage', 'BatteryCell3Voltage', 'VelocityX', 'VelocityY', 'VelocityZ', 'Pitch', 'Roll', 'Yaw', 'Yaw(360)', 'RcAileron', 'RcElevator', 'RcGyro', 'RcRudder', 'RcThrottle', 'NonGpsError', 'GoHomeStatus', 'AppTip', 'AppWarning', 'AppMessage']
+
+[2] UÇUŞ FAZI İZOLASYONU (SANAL ROTA TANIMI)
+- Başlangıç (WP1 - Index 0): Lat=38.956893, Lon=-95.274933
+- Hedef (WP2 - Index 658): Lat=38.956830, Lon=-95.274871
+- Filtreleme Sonucu: 659 satır korundu (Dönüş fazı olan 324 satır çıkarıldı)
+
+[3] KİNEMATİK ÖZNİTELİK MÜHENDİSLİĞİ
+- Sanal İdeal Rota Uzunluğu: 8.75 metre | Rota Açısı (Bearing): 142.27°
+- 'xte' türetildi: (-) Rotanın SOLUNDA, (+) Rotanın SAĞINDA (metre)
+- 'heading_error' türetildi: İHA yönelimi (heading) ile rota açısı farkı (-) Sol, (+) Sağ (derece)
+- Kapsam Dışı Eksenler: 2D yatay düzlem çalışıldığı için Pitch ve Roll dahil edilmemiştir.
+
+[4] VERİ İNDİRGEME VE SONUÇ DOSYASI (db/processed_flight.csv)
+- Sütun İndirgeme: 43 sütundan 7 sütuna indirgendi.
+- Aktif Sütunlar: ['zaman', 'x', 'y', 'xte', 'heading', 'heading_error', 'hiz']
+- Toplam Uçuş Süresi: 65.80 saniye
+
+[5] İŞLENMİŞ VERİ İSTATİSTİKLERİ (BULANIK KÜME SINIRLARI İÇİN REFERANS)
+              xte  heading_error         hiz
+count  659.000000     659.000000  659.000000
+mean     0.255889      43.556341    0.413809
+std      1.063637       0.229659    0.697743
+min     -2.004197      42.526295    0.000000
+25%     -0.198073      43.426295    0.000000
+50%      0.087980      43.526295    0.000000
+75%      0.386244      43.626295    0.500000
+max      3.946180      45.026295    3.000000
+
+==========================================================

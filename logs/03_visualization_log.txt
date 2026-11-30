@@ -1,0 +1,13 @@
+==========================================================
+ADIM 3: GÖRSELLEŞTİRME VE SUNUM ÇIKTILARI RAPORU
+Tarih/Saat: 2026-11-30 13:14:09
+==========================================================
+
+[1] SİMÜLASYON VERİSİ YÜKLENDİ (db/fuzzy_results.csv)
+- Görselleştirilecek Toplam Adım: 659
+
+[2] ÜYELİK FONKSİYONLARI GRAFİĞİ KAYDEDİLDİ -> plots/01_membership_functions.png
+[3] SİMÜLASYON VE HARİTA GRAFİĞİ KAYDEDİLDİ -> plots/02_flight_simulation_demo.png
+[4] KARAR DAĞILIMI GRAFİĞİ KAYDEDİLDİ -> plots/03_decision_distribution.png
+
+==========================================================

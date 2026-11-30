@@ -1,0 +1,14 @@
+# Sanal Ortam ve Python Önbellekleri
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# macOS Sistem Dosyaları
+.DS_Store
+
+# Büyük Medya Dosyaları ve Kişisel/Ders Belgeleri
+db/
+makale/
+BM462_23118080019_ProjeOneriFormu.pdf
